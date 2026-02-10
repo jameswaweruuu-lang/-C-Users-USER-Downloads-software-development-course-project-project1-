@@ -1,0 +1,65 @@
+*{font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+}
+
+.wrapper{
+    background: #ac1515;
+    padding: 0%;
+
+}
+
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.row{
+    display: flex;
+    width: 900px;
+    height: 550px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px 1px rgba(0,0,0,0.1);
+    background: #fff;
+}
+
+.side-image{
+    background-image: url(a1134f31e1fcb49578ef628a4b8125d1.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat:no-repeat ;
+    position: relative;
+    border-radius: 10px 0 0 10px;
+}
+.right{
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.header h1{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+.input-field{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+.input-field label .log-in-btn{
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+.text{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.input-form{
+    width: 100%;
+}
